@@ -1,4 +1,16 @@
+<p align="center">
+  <img src="assets/rust-logo.png" width="120" alt="Rust logo" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/axum-logo-white.svg" />
+    <img src="assets/axum-logo-black.svg" height="110" alt="Axum logo" />
+  </picture>
+</p>
+
+<div align="center">
+
 # axum-server
+
+</div>
 
 A lightweight **Task Management REST API** built with [Axum](https://github.com/tokio-rs/axum) — Rust's fast, ergonomic web framework from the Tokio ecosystem.
 
